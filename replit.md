@@ -23,15 +23,17 @@ A basic HTML, CSS, and JavaScript starter template with organized file structure
 - Interactive demo components (buttons, counter)
 - Mobile-responsive design
 - Organized file structure
+- **Live reload** - automatic browser refresh on file changes
 
 ## Tech Stack
 - **Frontend**: HTML5, CSS3, Vanilla JavaScript (ES6+)
-- **Server**: Python HTTP Server (for development)
+- **Dev Server**: live-server (with real-time reload)
 
 ## Getting Started
-The project uses a simple Python HTTP server to serve the static files. Just click Run to start the development server.
+The project uses live-server for development with automatic browser reload. Just click Run to start the development server. Any changes to HTML, CSS, or JavaScript files will automatically refresh your browser.
 
 ## Recent Changes
+- 2025-10-23: Added live-server for real-time reloading
 - 2025-10-23: Initial project setup with HTML, CSS, and JS files
 
 ## User Preferences

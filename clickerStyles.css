@@ -1,0 +1,24 @@
+body {
+  background-color: #161c3c;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  font-family: "Comic Sans MS", "Comic Sans", cursive
+}
+
+button {
+  background-color: #ffffff;
+  color: #161c3c;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #cccccc
+}
