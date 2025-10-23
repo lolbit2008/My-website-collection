@@ -4,7 +4,7 @@ let clicks = 0;
 console.log(clicksEl);
 
 function refreshScreen() {
-  clicksEl.innerText = clicks;
+  clicksEl.textContent = clicks;
 };
 
 clickerEl.addEventListener("click", function() {
