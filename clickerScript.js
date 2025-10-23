@@ -1,7 +1,7 @@
 let clicksEl = document.getElementById("clicks");
 let clickerEl = document.getElementById("clicker");
 let clicks = 0;
-console.log(clicksEl);
+console.log(clickerEl);
 
 function refreshScreen() {
   clicksEl.textContent = clicks;
