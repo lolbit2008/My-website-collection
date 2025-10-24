@@ -1,0 +1,71 @@
+Html, body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: 100vw;
+  background: #161c3c;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+  font-size: 3vw;
+}
+#back {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 20px;
+  color: #ffffff;
+  text-decoration: none
+}
+
+#back:hover {
+  text-decoration: underline;
+}
+#MainDiv {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+#chatBox {
+  margin: 0;
+  padding: 0.5em;
+  width: 99%;
+  height: 65%;
+  box-sizing: border-box;
+  box-shadow: inset 0 0 0 2px #9c9c9c;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  border-radius: 0.25em;
+  gap: 0.5em;
+  overflow-y: scroll;
+}
+.chatText {
+  padding: 0;
+  margin: 0;
+  scroll-behavior: smooth;
+  scroll-initial-target: true;
+}
+#chatInput {
+  width: 95.5%;
+  height: 2em;
+  font-size: 1em;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+  color: #ffffff;
+  background: #161c3c;
+  border: 2px solid #9c9c9c;
+  border-radius: 5px;
+  padding: 0 0.5em;
+  margin: 0.5em 0;
+  outline: none;
+}
+#chatInput:focus {
+  border: 2px solid #ffffff;
+}

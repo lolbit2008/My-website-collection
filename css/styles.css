@@ -10,23 +10,43 @@ Html, body {
   justify-content: flex-start;
   align-items: center;
   font-family: "Comic Sans MS", "Comic Sans", cursive;
+  font-size: 3vw;
 }
-#linkEl {
+.linkEl {
+  text-decoration: none;
   color: #ffffff;
-  text-decoration: underline;
   font-size: 20px;
   margin-top: 10px;
 }
+.linkEl:hover {
+  color: #fee7e7;
+  text-decoration: underline;
+}
+#textDiv {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 #textEl {
-  
+  flex-wrap: wrap;
+  overflow-wrap: break-word;
+  line-break:;
+  width: 90%;
+  padding: 0 0.5em 1em 0.5em;
+  text-align:center;
 }
 #LinksDiv {
-  padding: 0 0 0 1em ;
   width: 90%;
-  padding: 1em 0.5em;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
   border: 2px solid #9c9c9c;;
+}
+.liEl {
+  padding: 0.2em 1em;
+}
+#ulEl {
+  padding: 0 0 0 2.5em ;
 }
