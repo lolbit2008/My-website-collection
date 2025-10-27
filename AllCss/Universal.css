@@ -1,4 +1,4 @@
-html,body {
+Html, body {
     margin: 0;
     padding: 0;
     height: 100vh;
@@ -10,7 +10,7 @@ html,body {
     justify-content: center;
     align-items: center;
     font-family: "Comic Sans MS", "Comic Sans", cursive;
-  
+
 }
 #back {
   position: absolute;

@@ -1,11 +1,5 @@
 body {
-  background-color: #161c3c;
-  color: #ffffff;
-  display: flex;
-  flex-direction: column;
   justify-content: flex-start;
-  align-items: center;
-  font-family: "Comic Sans MS", "Comic Sans", cursive
 }
 
 button {
@@ -21,17 +15,4 @@ button {
 
 button:hover {
   background-color: #cccccc
-}
-
-#back {
-  position: absolute;
-  top: 10px;
-  left: 10px;
-  font-size: 20px;
-  color: #ffffff;
-  text-decoration: none
-}
-
-#back:hover {
-  text-decoration: underline;
 }
