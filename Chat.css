@@ -10,7 +10,6 @@ Html, body {
   justify-content: flex-start;
   align-items: center;
   font-family: "Comic Sans MS", "Comic Sans", cursive;
-  font-size: 3vw;
 }
 #back {
   position: absolute;
@@ -25,18 +24,20 @@ Html, body {
   text-decoration: underline;
 }
 #MainDiv {
+  margin: 3em 0 0 0;
   width: 100%;
   height: 100%;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
   align-items: center;
+  gap: 0.1em;
 }
 #chatBox {
   margin: 0;
   padding: 0.5em;
   width: 99%;
-  height: 65%;
+  height: 80%;
   box-sizing: border-box;
   box-shadow: inset 0 0 0 2px #9c9c9c;
   display: flex;
@@ -54,17 +55,19 @@ Html, body {
   scroll-initial-target: true;
 }
 #chatInput {
-  width: 95.5%;
-  height: 2em;
-  font-size: 1em;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border: none;
+  width: 99%;
+  height: 3em;
   font-family: "Comic Sans MS", "Comic Sans", cursive;
   color: #ffffff;
   background: #161c3c;
-  border: 2px solid #9c9c9c;
+  box-shadow: inset 0 0 0 2px #9c9c9c;
   border-radius: 5px;
-  padding: 0 0.5em;
-  margin: 0.5em 0;
   outline: none;
+  padding: 0 0 0 0.5em;;
 }
 #chatInput:focus {
   border: 2px solid #ffffff;
