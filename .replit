@@ -23,7 +23,7 @@ outputType = "webview"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
-args = "npx live-server --port=5000 --host=0.0.0.0 --no-browser"
+args = "node server.js"
 waitForPort = 5000
 
 [[workflows.workflow]]
@@ -40,9 +40,6 @@ localPort = 5000
 externalPort = 80
 
 [[ports]]
-localPort = 33225
-
-[[ports]]
 localPort = 35891
 externalPort = 3000
 
@@ -53,6 +50,10 @@ externalPort = 3001
 [[ports]]
 localPort = 41623
 externalPort = 3002
+
+[[ports]]
+localPort = 44153
+externalPort = 3003
 
 [nix]
 channel = "stable-25_05"

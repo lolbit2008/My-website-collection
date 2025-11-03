@@ -1,6 +1,5 @@
 const ChatTextTemplate = document.querySelector('#ChatTextTemplate').content;
 const chatBox = document.querySelector('#chatBox');
-export {inputChat, ParseJson};
 
 fetch("/api/messages")
     .then(Response => Response.json())
@@ -42,3 +41,5 @@ function ParseJson(value) {
         console.error('Error saving message:', error);
     });
 }
+
+export {inputChat, ParseJson};
