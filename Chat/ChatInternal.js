@@ -2,10 +2,10 @@ const ChatTextTemplate = document.querySelector('#ChatTextTemplate').content;
 const chatBox = document.querySelector('#chatBox');
 export {inputChat, ParseJson};
 
-fetch("Chat.json")
+fetch("/api/messages")
     .then(Response => Response.json())
     .then(data => loadMessages(data))
-    .catch(error => console.error("Error:", error));
+    .catch(error => console.error("Error loading messages:", error));
 
 function loadMessages(jsonData) {
     for(let i = 0; i < jsonData.length; i++) {
@@ -26,14 +26,19 @@ function ParseJson(value) {
         "MessageId": 0,
         "Message": value
     }
-    const fs = require('fs');
     
-    const jsonString = JSON.stringify(jsonData, null, 4);
-    fs.writeFile('user_data.json', jsonString, (err) => {
-        if (err) {
-            console.error('Error writing file:', err);
-        } else {
-            console.log('Successfully wrote to user_data.json');
-        }
+    fetch("/api/messages", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify(jsonData)
+    })
+    .then(response => response.json())
+    .then(data => {
+        console.log('Message saved successfully:', data);
+    })
+    .catch(error => {
+        console.error('Error saving message:', error);
     });
 }
