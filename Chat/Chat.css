@@ -1,6 +1,6 @@
 :root {
     --primary-color: #0e1111;
-    --border-color: white
+    --border-color: #FFFFFF;
 }
 * {
     margin: 0;
@@ -17,7 +17,7 @@ div {
     border-radius: 0.3em;
 }
 Html, body {
-    color: white;
+    color: var(--border-color);
     margin: 0;
     padding: 0;
     background: var(--primary-color);
@@ -25,10 +25,12 @@ Html, body {
 #MainDiv {
     position: relative;
     height: 100%;
+    min-height: 25em;
     aspect-ratio: 9/15;
     justify-content: flex-start;
 }
 #back {
+    color: var(--border-color);
     position: absolute;
     left: 0.69em;
     z-index: 1000;
@@ -53,13 +55,18 @@ Html, body {
     align-items: flex-start;
     gap: 0.1em;
     scroll-behavior: scroll;
+    overflow-x: hidden;
 }
 .chatText {
+    user-select: text;
+    text-align: left;
+    max-width: 23em;
     margin-top: 0.1em;
     margin-left: 0.4em;
+    word-wrap: break-word;
 }
 #ChatInput {
-    color: white;
+    color: var(--border-color);
     font-size: 1.25em;
     width:100%;
     height: auto;
@@ -85,7 +92,7 @@ Html, body {
 }
 #SignIn {
     font-size: 1.25em;
-    color: white;
+    color: var(--border-color);
     height: 2em;
     width: 100%;
     box-sizing: border-box;
@@ -132,7 +139,7 @@ Html, body {
     border-top: 0.1em solid var(--border-color);;
 }
 #ChatInput:focus, #SignIn:focus {
-    color: white;
+    color: var(--border-color);
     background: rgb(from var(--primary-color) calc(r + 1) calc(g + 1) calc(b + 1));
     caret-color: white;
 }
