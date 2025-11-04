@@ -6,12 +6,10 @@ const path = require('path');
 const app = express();
 const PORT = 5000;
 
-// Middleware
 app.use(cors());
 app.use(express.json());
 app.use(express.static(__dirname));
 
-// API endpoint to get all messages
 app.get('/api/messages', (req, res) => {
     const filePath = path.join(__dirname, 'Chat', 'Chat.json');
     
@@ -31,12 +29,10 @@ app.get('/api/messages', (req, res) => {
     });
 });
 
-// API endpoint to add a new message
 app.post('/api/messages', (req, res) => {
     const newMessage = req.body;
     const filePath = path.join(__dirname, 'Chat', 'Chat.json');
     
-    // Read existing messages
     fs.readFile(filePath, 'utf8', (err, data) => {
         if (err) {
             console.error('Error reading Chat.json:', err);
@@ -46,15 +42,12 @@ app.post('/api/messages', (req, res) => {
         try {
             let messages = JSON.parse(data);
             
-            // Set MessageId to the next available ID
             newMessage.MessageId = messages.length > 0 
                 ? Math.max(...messages.map(m => m.MessageId)) + 1 
                 : 0;
             
-            // Add new message to array
             messages.push(newMessage);
             
-            // Write back to file
             fs.writeFile(filePath, JSON.stringify(messages, null, 4), (writeErr) => {
                 if (writeErr) {
                     console.error('Error writing to Chat.json:', writeErr);
@@ -71,7 +64,6 @@ app.post('/api/messages', (req, res) => {
     });
 });
 
-// Start server
 app.listen(PORT, '0.0.0.0', () => {
     console.log(`Chat server running on http://0.0.0.0:${PORT}`);
     console.log('Live reload enabled - server will restart on file changes');

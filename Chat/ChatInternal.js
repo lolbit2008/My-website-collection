@@ -1,27 +1,36 @@
 const ChatTextTemplate = document.querySelector('#ChatTextTemplate').content;
-const chatBox = document.querySelector('#chatBox');
+const chatBox = document.querySelector('#chatBoxDiv');
+GetMessages()
 
-fetch("/api/messages")
+function clearMessages() {
+    chatBox.innerHTML = ""
+}
+
+function GetMessages() {
+    fetch("/api/messages")
     .then(Response => Response.json())
-    .then(data => loadMessages(data))
+    .then(data => {
+        clearMessages();
+        loadMessages(data)
+    })
     .catch(error => console.error("Error loading messages:", error));
+}
 
 function loadMessages(jsonData) {
     for(let i = 0; i < jsonData.length; i++) {
-        inputChat(jsonData[i].Message)
+        inputChat(jsonData[i].Message, jsonData[i].User)
     }
 }
 
-function inputChat(value) {
+function inputChat(value, user) {
     let chatText = ChatTextTemplate.cloneNode(true);
     let chatTextEl = chatText.querySelector('.chatText')
-    chatTextEl.textContent = value;
+    chatTextEl.textContent = `${value} - ${user}`;
     chatBox.appendChild(chatText);
 }
-
-function ParseJson(value) {
+function ParseJson(value, User) {
     let jsonData = {
-        "UserId": 0,
+        "User": User,
         "MessageId": 0,
         "Message": value
     }
@@ -42,4 +51,5 @@ function ParseJson(value) {
     });
 }
 
+setInterval(GetMessages, 1000)
 export {inputChat, ParseJson};

@@ -12,13 +12,19 @@ Html, body {
     font-family: "Comic Sans MS", "Comic Sans", cursive;
 
 }
+* {
+    user-select: none;
+}
+input:focus {
+  outline: none;
+}
 #back {
-  position: absolute;
-  top: 10px;
-  left: 10px;
-  font-size: 20px;
-  color: #ffffff;
-  text-decoration: none
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 20px;
+    color: #ffffff;
+    text-decoration: none;
 }
 #back:hover {
     text-decoration: underline;
